@@ -4,12 +4,6 @@ Native macOS application for the DJI LUT Studio workflow. [Download DJI LUT Stud
 
 The project targets macOS 26 and Swift 6. The app is inspired by the [GitHub project DJI LUT Studio V2](https://github.com/gal756/DJI-LUT-Studio-V2). Many thanks, @gal756 👍
 
-## Build
-
-Open `DJILutStudio.xcodeproj` in Xcode and build the `DJILutStudio` scheme. Video export uses macOS AVFoundation and Core Image; no external FFmpeg installation is required. The bundled `lut_manifest.json` and `lut_library` are taken from DJI-LUT-Studio-V2.
-
-The app supports video import and drag and drop, filename based device profile suggestions, bundled DJI/creative LUT selection, `.cube` LUT grading, look adjustments, HEVC/H.264/ProRes 422 and ProRes 422 HQ export settings, sharpening, audio export, and output folder selection. Gyroflow remains an optional integration point.
-
 ## License, Copyright and Trademarks
 
 This macOS application is maintained by EoF Software Lab. Copyright © 2026 EoF Software Lab. It is based on the original DJI LUT Studio project, © 2026 DJI LUT Studio Contributors, created by gal756. The original project's application code is offered under the [MIT License](https://github.com/gal756/DJI-LUT-Studio-V2/blob/main/LICENSE). That license applies to the upstream code and does not by itself relicense third-party materials bundled with or referenced by the project. See the original project's [third-party license and legal notices](https://github.com/gal756/DJI-LUT-Studio-V2/blob/main/THIRD_PARTY_LICENSES.md) for upstream details.
