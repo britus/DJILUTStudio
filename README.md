@@ -2,7 +2,7 @@
 
 Native macOS application for the DJI LUT Studio workflow. [Download DJI LUT Studio](https://djilutstudio.eofsl.com/) to start your easy color grading workflow.
 
-The project targets macOS 26 and Swift 6. The app is inspired by the [GitHub project DJI LUT Studio V2](https://github.com/gal756/DJI-LUT-Studio-V2). Many thanks, @gal756 👍
+The app is inspired by the [GitHub project DJI LUT Studio V2](https://github.com/gal756/DJI-LUT-Studio-V2). Many thanks, @gal756 👍
 
 ## License, Copyright and Trademarks
 
