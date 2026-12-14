@@ -2,8 +2,6 @@
 
 Native macOS application for the DJI LUT Studio workflow. [Download DJI LUT Studio](https://djilutstudio.eofsl.com/) to start your easy color grading workflow.
 
-The app is inspired by the [GitHub project DJI LUT Studio V2](https://github.com/gal756/DJI-LUT-Studio-V2). Many thanks, @gal756 👍
-
 ## License, Copyright and Trademarks
 
 This macOS application is maintained by EoF Software Lab. Copyright © 2026 EoF Software Lab. It is based on the original DJI LUT Studio project, © 2026 DJI LUT Studio Contributors, created by gal756. The original project's application code is offered under the [MIT License](https://github.com/gal756/DJI-LUT-Studio-V2/blob/main/LICENSE). That license applies to the upstream code and does not by itself relicense third-party materials bundled with or referenced by the project. See the original project's [third-party license and legal notices](https://github.com/gal756/DJI-LUT-Studio-V2/blob/main/THIRD_PARTY_LICENSES.md) for upstream details.
